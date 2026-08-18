@@ -2,8 +2,7 @@
 
 A generic, from-scratch version of the patterns that make a real personal
 automation fleet work — extracted so anyone can bootstrap their own private
-notes vault plus a small automation repo, without inheriting a single
-WhatsApp number, E*TRADE hook, or macOS-specific job. Read
+notes vault plus a small automation repo, or macOS-specific job. Read
 `docs/LEARNINGS.md` first — it explains *why* each piece exists, not just
 what it does.
 
