@@ -46,6 +46,17 @@ or just look through your recent notes. It only happens once; it's not
 something that runs again on its own. Didn't take it at setup? Just ask
 Claude for it any time — it works the same way later.
 
+## Your contacts, if you started them
+
+If you said yes when Claude offered to pull contacts out of your backfill,
+you now have a simple note for each person you interact with regularly —
+who they are, how you know them, and when you last talked. Ask "what do
+you know about [someone]?" or "when did I last talk to [someone]?" and
+Claude will check there first. Your morning sweep (if you have one) keeps
+these up to date on its own — you don't need to maintain them by hand.
+Didn't start this at setup? Ask Claude any time, as long as you've done a
+backfill at some point for it to build from.
+
 ## Where your notes actually live
 
 Everything is saved as plain text files. If you're not sure exactly where,

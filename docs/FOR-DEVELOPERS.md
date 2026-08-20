@@ -57,7 +57,12 @@ Fireflies, tldv, Otter, or similar) if one is connected — see
 degrades when a source isn't connected. The same file also documents a
 one-time backfill variant (wider lookback, one consolidated note instead
 of a daily entry) that `second-brain-starter` offers separately, so a
-new vault doesn't start completely empty. Nothing else is scheduled or
+new vault doesn't start completely empty — and, only if that backfill
+actually ran, a further offer to seed `wiki/entities/` with lightweight
+contact notes from it (name, relationship, last contact, recent
+interactions), which the daily sweep then keeps current by appending to
+existing entries. It never creates *new* entity notes on its own — only
+onboarding's explicit offer grows that list. Nothing else is scheduled or
 integrated with any other channel/bot — that's specific to how *you* want
 to interact with your own second brain. `bin/example-flow.sh` is still
 there as a template for OS-scheduled automation (cron/launchd/systemd) if

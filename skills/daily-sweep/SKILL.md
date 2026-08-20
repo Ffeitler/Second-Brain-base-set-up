@@ -118,6 +118,46 @@ Keep it to the handful of things that actually look worth keeping, not a
 full replay of two weeks of inbox — this is meant to give the vault a
 running start, not become its biggest file.
 
+## Starting contact notes from a backfill (only during onboarding)
+
+Offered separately by `second-brain-starter`'s Step 8, only after a
+backfill has actually run. Turns the same backfilled data into a handful
+of lightweight contact notes — the seed of a personal CRM, not an
+exhaustive directory.
+
+1. From the backfilled email/calendar/chat/meeting data, identify people
+   who came up more than once or clearly represent an ongoing
+   relationship — a colleague, a recurring meeting attendee, a real
+   back-and-forth thread. Skip one-off senders, mailing lists, automated
+   notifications, and anyone you can't say anything real about.
+2. For each one, create a note at `$VAULT/wiki/entities/<person-name>.md`:
+
+```markdown
+# <Name>
+
+- **Who**: <role/company if known>
+- **How you know them**: <best guess from context — colleague, client,
+  recurring meeting, etc.>
+- **Last contact**: <date>
+
+## Recent interactions
+- <date> — <one-line summary>
+```
+
+3. Don't create dozens of these. A handful of real, recognizable people
+   is more useful than an exhaustive list of everyone who ever emailed
+   them — if in doubt, leave someone out rather than force a thin note.
+
+## Keeping contact notes current (every sweep, if any exist)
+
+If `$VAULT/wiki/entities/` already has notes (from a backfill, or ones
+the person created themselves), check whether anyone from today's sweep
+matches one. If so, append a line to that person's "Recent interactions"
+list and update "Last contact" — in addition to, not instead of, the
+daily summary above. Don't create *new* entity notes during a routine
+daily sweep, only update existing ones; growing the contact list is an
+onboarding-time offer, not something that should happen silently.
+
 ## Setting this up (only needed once)
 
 This flow only runs when something triggers it — either someone asking

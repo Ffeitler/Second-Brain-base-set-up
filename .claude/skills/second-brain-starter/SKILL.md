@@ -140,6 +140,27 @@ time."
 
 If no: skip silently, no need to explain why.
 
+## Step 8 — Offer to start a simple contacts view from the backfill (optional)
+
+Only offer this if Step 7's backfill actually ran and turned up real
+content — there's nothing to build from otherwise, so skip silently if
+Step 7 was skipped or found nothing.
+
+> "While I was looking back, I noticed you interact regularly with a few
+> people. Want me to pull those out into simple contact notes — who they
+> are, how you know them, and when you last talked — so you can ask me
+> things like 'what do I know about so-and-so' later? Think of it as a
+> lightweight, personal CRM."
+
+If yes, follow `skills/daily-sweep/SKILL.md`'s "Starting contact notes
+from a backfill" section — it covers who's worth a note, the format, and
+where they live (`wiki/entities/`). Afterward, tell them plainly what you
+did: "I started contact notes for a handful of people you seem to talk to
+regularly — [a couple of real names]. Ask me about any of them any time,
+and I'll keep them updated as we go."
+
+If no, or Step 7 didn't run: skip silently.
+
 ## If something goes wrong
 
 - Tool errors, permission prompts, missing dependencies: explain the

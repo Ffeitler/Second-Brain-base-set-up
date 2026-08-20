@@ -46,6 +46,10 @@ files, nothing is sent anywhere else.
 - **An optional one-time backfill** — Claude can also look back over the
   last week or two of that same email/calendar/chat and pull in anything
   worth keeping, so your notes folder isn't starting completely empty.
+- **An optional lightweight CRM**, seeded from that backfill — simple
+  contact notes for the people you actually interact with, kept current
+  by the morning sweep afterward, so you can ask "what do I know about
+  [someone]" and get a real answer.
 
 Full day-to-day usage guide → [`docs/USING-YOUR-SECOND-BRAIN.md`](docs/USING-YOUR-SECOND-BRAIN.md)
 
