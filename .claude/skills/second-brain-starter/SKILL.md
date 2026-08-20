@@ -116,6 +116,30 @@ If no, or they'd rather decide later: skip this entirely and don't bring
 it up again unless they ask. It's also safe to set up later — the same
 three steps work whenever someone changes their mind.
 
+## Step 7 — Offer a one-time backfill (optional)
+
+Independent of whatever they answered in Step 6 — someone might want this
+without the recurring sweep, or vice versa. Only offer it if Step 6 found
+at least one relevant connector actually connected; otherwise skip
+silently, don't bring up a feature they can't use yet.
+
+> "Since your notes folder is starting empty, want me to look back over
+> the last week or two of your email, calendar, and Teams chat and pull in
+> anything worth keeping, so you're not starting from zero? This is a
+> one-time thing, not ongoing — just to give your second brain a head
+> start."
+
+If yes, follow `skills/daily-sweep/SKILL.md`'s "One-time backfill" section
+exactly — it covers the sources, the lookback window, and where the
+result gets written (one consolidated note, not several backdated ones).
+Afterward, tell them plainly what you found and where you put it, e.g.:
+"I looked back over the last two weeks and pulled together what seemed
+worth keeping — a few open threads from email, your recent meetings, and
+a couple of things from Teams. Saved it as one note — ask me about it any
+time."
+
+If no: skip silently, no need to explain why.
+
 ## If something goes wrong
 
 - Tool errors, permission prompts, missing dependencies: explain the

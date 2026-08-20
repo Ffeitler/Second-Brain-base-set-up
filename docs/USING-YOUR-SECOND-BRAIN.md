@@ -37,6 +37,15 @@ say "give me my daily review" and it'll already be in there. If you skipped
 it during setup, ask Claude to set it up any time — it needs your Outlook
 and Teams connected, which Claude will check for you.
 
+## Your one-time backfill, if you took it
+
+If you said yes when Claude offered to look back over your recent email,
+calendar, and Teams chat during setup, there's a note already waiting for
+you summarizing the last week or two — ask "what did my backfill find?"
+or just look through your recent notes. It only happens once; it's not
+something that runs again on its own. Didn't take it at setup? Just ask
+Claude for it any time — it works the same way later.
+
 ## Where your notes actually live
 
 Everything is saved as plain text files. If you're not sure exactly where,

@@ -43,6 +43,9 @@ files, nothing is sent anywhere else.
 - **An optional morning sweep** of your email, calendar, and Teams chat —
   Claude will offer to set this up during setup if you want it; it's the
   one thing in this project that runs on its own schedule.
+- **An optional one-time backfill** — Claude can also look back over the
+  last week or two of that same email/calendar/chat and pull in anything
+  worth keeping, so your notes folder isn't starting completely empty.
 
 Full day-to-day usage guide → [`docs/USING-YOUR-SECOND-BRAIN.md`](docs/USING-YOUR-SECOND-BRAIN.md)
 

@@ -54,7 +54,10 @@ skill. It checks Outlook email/calendar and Teams chat via the Microsoft
 365 connector, and optionally a meeting-transcript connector (Fathom,
 Fireflies, tldv, Otter, or similar) if one is connected — see
 `skills/daily-sweep/SKILL.md` for exactly what it checks and how it
-degrades when a source isn't connected. Nothing else is scheduled or
+degrades when a source isn't connected. The same file also documents a
+one-time backfill variant (wider lookback, one consolidated note instead
+of a daily entry) that `second-brain-starter` offers separately, so a
+new vault doesn't start completely empty. Nothing else is scheduled or
 integrated with any other channel/bot — that's specific to how *you* want
 to interact with your own second brain. `bin/example-flow.sh` is still
 there as a template for OS-scheduled automation (cron/launchd/systemd) if

@@ -80,6 +80,44 @@ version of the summary, if your session has a notification tool available
 (e.g. `PushNotification`) — best-effort. If there isn't one, the note in
 the vault is the delivery, and that's sufficient on its own.
 
+## One-time backfill (only during onboarding)
+
+Separate from the daily version above — a single, one-time deeper look
+back, not an ongoing habit. Used when `second-brain-starter` offers it
+during setup (its own step for this) — never run this automatically, and
+never more than once for the same person.
+
+Same sources, same connect-before-assume rule as the daily sweep, but:
+- Look back further — default to the last 1-2 weeks rather than the last
+  day, unless told otherwise. Don't ask "how many days exactly," just
+  pick something reasonable and say what window you used.
+- Write ONE consolidated note instead of writing into daily notes:
+  `$VAULT/wiki/sessions/<date>-getting-started.md`, formatted as:
+
+```markdown
+# Getting started — first look back
+
+Backfilled on <date>, covering the last <window>.
+
+## From email
+- ...
+
+## From your calendar
+- ...
+
+## From Teams
+- ...
+
+## From meeting transcripts
+- ... (only if a transcript source was checked)
+
+_Checked: email, calendar, chat[, meetings]. Not connected: <anything skipped>._
+```
+
+Keep it to the handful of things that actually look worth keeping, not a
+full replay of two weeks of inbox — this is meant to give the vault a
+running start, not become its biggest file.
+
 ## Setting this up (only needed once)
 
 This flow only runs when something triggers it — either someone asking
