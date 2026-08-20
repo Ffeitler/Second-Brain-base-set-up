@@ -1,67 +1,54 @@
-# Second Brain — starter kit
+# Your Second Brain
 
-A generic, from-scratch version of the patterns that make a real personal
-automation fleet work — extracted so anyone can bootstrap their own private
-notes vault plus a small automation repo, or macOS-specific job. Read
-`docs/LEARNINGS.md` first — it explains *why* each piece exists, not just
-what it does.
+A "second brain" is just a place where your notes, ideas, and decisions
+live — instead of scattered across sticky notes, texts to yourself, and
+things you meant to write down but forgot. This project sets one up for
+you, with Claude as the assistant that reads and writes into it for you.
 
-## Quickstart
+You don't need to know how to code. If you have access to **Claude
+Cowork**, this takes a couple of minutes and you'll never need to open a
+terminal or see a line of code.
 
-```sh
-./init.sh
+## Set it up
+
+1. Open Cowork.
+2. Paste this message to Claude, exactly as-is:
+
+```
+Please set up a private, personal second brain for me using the project
+at https://github.com/Ffeitler/Second-Brain-base-set-up — open and follow
+the instructions in that project's .claude/skills/second-brain-starter/SKILL.md
+file to walk me through the rest. I'm not a developer, so please handle
+all the technical steps yourself, explain everything in plain language,
+and don't make me use a terminal.
 ```
 
-Prompts for a few paths, then creates:
+3. Answer Claude's questions — just your name, and (optionally) where
+   you'd like your notes kept. If you're not sure, say so; Claude will pick
+   a sensible default for you.
 
-- **A private notes vault** (`raw/` inbox, `wiki/` structured notes,
-  `Daily Reviews/`, `Weekly Reviews/`) — plain Markdown, works with
-  Obsidian, Logseq, or any editor. Local-only: never push it anywhere.
-- **A small automation repo** (`lib/common.sh`, `doctor.sh`,
-  `bin/example-flow.sh`, `.claude/skills/`) — safe to put on GitHub,
-  because it holds no private data, only code.
+That's it. Claude does the rest and will explain, in plain language, what
+it made and how to use it going forward. If it asks for permission to run
+a command along the way, that's normal — it's just creating folders and
+files, nothing is sent anywhere else.
 
-Non-interactive (accepts every default, or whatever you set via env vars):
+## What you get
 
-```sh
-SB_NONINTERACTIVE=1 SB_VAULT_DIR=~/Notes SB_REPO_DIR=~/notes-automation ./init.sh
-```
+- **A private notes folder**, just plain text files, that this project
+  never pushes to GitHub or anywhere shared.
+- **Claude, wired up to read and write into it** — so you can just talk
+  normally ("I just got back from a great trip to...", "remind me what I
+  decided about...") and it keeps track for you.
+- **Daily and weekly summaries**, whenever you ask for them.
 
-Re-running is safe — `init.sh` never overwrites a file or directory that
-already exists.
+Full day-to-day usage guide → [`docs/USING-YOUR-SECOND-BRAIN.md`](docs/USING-YOUR-SECOND-BRAIN.md)
 
-## What you get, and what you don't
+## If something goes wrong
 
-You get: the vault/tooling split, the `$VAULT` contract, a health-check
-script, an idempotent-by-construction layout, and four Claude Code skills
-(`second-brain-session`, `raw-capture`, `daily-review`, `weekly-review`)
-that operate on your vault from day one.
+Short answers → [`docs/TROUBLESHOOTING.md`](docs/TROUBLESHOOTING.md)
 
-You don't get: any scheduled jobs, bots, or channel integrations — those
-are specific to how *you* want to interact with your own second brain.
-`bin/example-flow.sh` is a template for adding your own once you know what
-you want (see `docs/LEARNINGS.md` #3 for the naming convention worth
-following once you have more than one).
+## For developers
 
-## Layout of this kit
-
-| Path | Becomes |
-|---|---|
-| `init.sh` | The bootstrap script — run this |
-| `docs/LEARNINGS.md` | Why the structure looks like this |
-| `vault-template/` | Copied into the new vault as its `README.md` |
-| `lib/`, `doctor.sh`, `config/`, `bin/` | Copied into the new automation repo |
-| `skills/*/SKILL.md` | Copied into the new automation repo's `.claude/skills/` |
-
-## Customizing further
-
-- **More wiki domains**: answer the "extra domains" prompt, or just
-  `mkdir` a new folder under `wiki/` any time — no schema to update.
-- **A different review cadence**: edit `skills/daily-review` /
-  `weekly-review` before running `init.sh`, or after, in the generated repo.
-- **Scheduled automation**: copy `bin/example-flow.sh`, write the job, wire
-  it into cron/launchd/systemd/a CI schedule — whatever your platform gives
-  you. `doctor.sh` already checks for `launchctl`/`crontab` on PATH.
-- **A different capture channel** (chat bot, email, voice memos, whatever):
-  add a sender alongside `sb_notify` in `lib/common.sh` once you've picked
-  one — deliberately not decided for you here.
+Comfortable with git and a terminal, or want to know exactly what this
+does and why? → [`docs/FOR-DEVELOPERS.md`](docs/FOR-DEVELOPERS.md) and
+[`docs/LEARNINGS.md`](docs/LEARNINGS.md)

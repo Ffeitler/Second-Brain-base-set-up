@@ -10,8 +10,8 @@ financial details, relationships, unfinished thoughts.
 Your automation code (the scripts that read and write this vault) lives in
 a **separate** repo, so that code can be shared, backed up on GitHub, or
 handed to someone else without dragging your notes along with it. See
-`https://github.com/Ffeitler/Second-Brain-base-set-up/blob/main/docs/LEARNINGS.md` for why that split
-matters.
+[the LEARNINGS doc](https://github.com/Ffeitler/Second-Brain-base-set-up/blob/main/docs/LEARNINGS.md)
+for why that split matters.
 
 ## Layout
 

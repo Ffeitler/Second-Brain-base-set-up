@@ -1,0 +1,30 @@
+# Troubleshooting
+
+**Claude asked for permission to run a command — is that okay?**
+Yes. Setting this up means creating folders and files, which Claude always
+asks permission for before doing. It's not sending anything anywhere else.
+
+**Claude says something like "git not found" or "command not found."**
+This setup needs [Git](https://git-scm.com/downloads) available to fetch
+the project. Ask Claude to try again after it's installed — or ask Claude
+itself for help installing it, since that part can usually be automated.
+
+**I want to change my name, notes location, or anything else I answered
+during setup.**
+Just ask Claude — it's safe to run the setup again, it won't overwrite
+anything you already have.
+
+**Where exactly are my files?**
+Ask Claude "where are my second brain files saved?" — it'll give you the
+exact location.
+
+**I want to stop using this / delete everything.**
+Your notes are just a folder of plain text files — delete it like you
+would any folder. There's no account, subscription, or cloud service tied
+to this project itself that needs cancelling.
+
+**Something else went wrong and Claude is stuck.**
+Tell Claude plainly what happened ("that didn't work, can you try a
+different way?") — it can usually diagnose its own errors. If it keeps
+failing, ask it to explain the error in plain English rather than showing
+you the raw message, and go from there.

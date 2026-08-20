@@ -1,0 +1,47 @@
+# Using your second brain, day to day
+
+Once it's set up, there's nothing to open, launch, or remember to run. You
+just talk to Claude — in the same kind of session you used to set it up —
+the same way you'd talk to it about anything else.
+
+## Just talk, and it remembers
+
+You don't need to say "save this." If you mention something worth
+keeping — a decision, a plan, a fact, something you want to remember —
+Claude notices and saves it for you automatically. Try:
+
+- "I just had a really productive call with [someone] about [something] —
+  we decided to..."
+- "Remind me later that I need to..."
+- "I've been thinking about switching careers to..."
+
+## Ask it what it knows
+
+- "What do you know about [person/topic]?"
+- "What have I been thinking about lately?"
+- "Did I ever decide what to do about [something]?"
+
+## Get a summary
+
+- "Give me my daily review" — a short recap of what came up today and
+  what's still open.
+- "Give me my weekly review" — patterns across the week, decisions made,
+  things worth turning into a permanent note.
+
+## Where your notes actually live
+
+Everything is saved as plain text files. If you're not sure exactly where,
+just ask: "where are my notes saved?" — Claude will tell you the real
+location. You can open that folder in any note-taking app that reads
+plain text files — [Obsidian](https://obsidian.md) is a popular free
+one — but you never have to; talking to Claude is enough on its own.
+
+## A few honest limits, for now
+
+- Nothing runs on its own yet — no automatic daily reminders, no
+  background bots. You ask, Claude answers. (If you want that later, it's
+  possible to add — just ask.)
+- This project never uploads your notes anywhere or pushes them to
+  GitHub. Where exactly they're stored depends on how your Claude session
+  is set up — if that matters to you, just ask Claude directly and it'll
+  tell you honestly.
