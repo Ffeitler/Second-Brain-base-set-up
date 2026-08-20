@@ -1,9 +1,10 @@
 # What this starter kit carries over
 
 This kit distills the structural decisions behind one specific person's
-automation fleet — a WhatsApp bot, E*TRADE hooks, macOS launchd jobs, a
-family-radar watcher. None of that is reusable as-is; it's tuned to one
-household. What *is* reusable is the set of structural decisions that made
+automation fleet — a self-chat bot, financial-account hooks, macOS
+launchd jobs, a family-radar watcher. None of that is reusable as-is;
+it's tuned to one household. What *is* reusable is the set of structural
+decisions that made
 the fleet maintainable instead of a pile of one-off scripts. This starter
 kit extracts those decisions, generic and unopinionated about your
 channels, tools, or domains. Each one exists because skipping it caused a
@@ -105,7 +106,7 @@ weekly one is more valuable done by hand while you're new to the system.
 
 ---
 
-None of the above requires WhatsApp, E*TRADE, macOS, or any specific tool.
+None of the above requires macOS, or any other specific platform or tool.
 Everything in this kit implements these eight ideas with the minimum
 scaffolding needed to be useful, and nothing else. Add your own channels,
 domains, and scheduled jobs on top — that's the customization surface this

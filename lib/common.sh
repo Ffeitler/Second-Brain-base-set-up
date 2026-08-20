@@ -9,9 +9,9 @@
 #     SB_LOG_FILE      — where sb_log appends (default: stderr)
 #     SB_NOTIFY_TITLE  — notification title (default: "Second Brain")
 #
-# Generic on purpose: no channel-specific senders (WhatsApp/Slack/etc) are
-# baked in here — add your own alongside sb_notify once you know which
-# channel you actually want. See https://github.com/Ffeitler/Second-Brain-base-set-up/blob/main/docs/LEARNINGS.md.
+# Generic on purpose: no channel-specific senders are baked in here — add
+# your own alongside sb_notify once you know which channel you actually
+# want. See https://github.com/Ffeitler/Second-Brain-base-set-up/blob/main/docs/LEARNINGS.md.
 # ============================================================
 
 SB_REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
