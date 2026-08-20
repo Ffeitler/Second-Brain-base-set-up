@@ -86,6 +86,8 @@ if [ ! -d "$SB_VAULT_DIR/.git" ] && command -v git >/dev/null 2>&1; then
     cat > "$SB_VAULT_DIR/.gitignore" <<'EOF'
 .DS_Store
 EOF
+    git -C "$SB_VAULT_DIR" add -A
+    git -C "$SB_VAULT_DIR" commit -q -m "Bootstrap second brain vault" || true
     echo "  vault: local git repo initialized (never push this — see README.md)"
 fi
 
