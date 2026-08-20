@@ -87,6 +87,35 @@ Do not walk them through `docs/FOR-DEVELOPERS.md`, `docs/LEARNINGS.md`, or
 any file path involving `.sh`, `git`, or `$VAULT` — those are for people
 who explicitly ask "how does this actually work" or "show me the code."
 
+## Step 6 — Offer the daily sweep (optional)
+
+Only after everything else works, and only as an offer — don't assume:
+
+> "One more thing, totally optional: I can check your email, calendar, and
+> Teams chat every morning and leave you a short summary, so it's waiting
+> for you instead of you having to ask. Want me to set that up?"
+
+If yes:
+1. Check what's actually connected (e.g. via `ListConnectors`) rather than
+   assuming. This needs the **Microsoft 365** connector — it covers
+   Outlook email, Outlook calendar, and Teams chat together as one thing.
+   If it's not connected, say so plainly, tell them they can connect it
+   in their Claude/Cowork connector settings, and offer to set the sweep
+   up once they have — don't block the rest of setup on this.
+2. If it's connected, create a Routine (a scheduled trigger — your
+   platform's tool for this is usually named something like
+   `create_trigger`) that fires once each morning with a prompt telling
+   the session to run the `daily-sweep` skill (installed alongside this
+   one, at `.claude/skills/daily-sweep/SKILL.md`). Pick a reasonable
+   morning time unless they say otherwise.
+3. Mention, once, that meeting-transcript coverage needs a separate
+   connector (Fathom, Fireflies, tldv, Otter, or similar) if they want
+   meeting summaries folded in too — note that it exists, don't push it.
+
+If no, or they'd rather decide later: skip this entirely and don't bring
+it up again unless they ask. It's also safe to set up later — the same
+three steps work whenever someone changes their mind.
+
 ## If something goes wrong
 
 - Tool errors, permission prompts, missing dependencies: explain the

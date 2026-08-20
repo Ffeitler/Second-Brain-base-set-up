@@ -40,6 +40,9 @@ files, nothing is sent anywhere else.
   normally ("I just got back from a great trip to...", "remind me what I
   decided about...") and it keeps track for you.
 - **Daily and weekly summaries**, whenever you ask for them.
+- **An optional morning sweep** of your email, calendar, and Teams chat —
+  Claude will offer to set this up during setup if you want it; it's the
+  one thing in this project that runs on its own schedule.
 
 Full day-to-day usage guide → [`docs/USING-YOUR-SECOND-BRAIN.md`](docs/USING-YOUR-SECOND-BRAIN.md)
 

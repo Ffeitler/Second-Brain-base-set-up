@@ -18,6 +18,12 @@ anything you already have.
 Ask Claude "where are my second brain files saved?" — it'll give you the
 exact location.
 
+**My morning sweep isn't working / says something isn't connected.**
+It needs your Outlook and Teams connected through Claude's connector
+settings (the same place you'd connect any app to Claude) — ask Claude to
+check what's connected and it'll tell you plainly what's missing. Meeting
+transcripts need a separate connector on top of that and are optional.
+
 **I want to stop using this / delete everything.**
 Your notes are just a folder of plain text files — delete it like you
 would any folder. There's no account, subscription, or cloud service tied

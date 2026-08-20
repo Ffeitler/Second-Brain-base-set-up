@@ -28,6 +28,15 @@ Claude notices and saves it for you automatically. Try:
 - "Give me my weekly review" — patterns across the week, decisions made,
   things worth turning into a permanent note.
 
+## Your morning sweep, if you set one up
+
+If you said yes when Claude offered a daily sweep, you don't need to do
+anything — each morning it checks your email, calendar, and Teams chat
+and leaves a short summary in that day's note before you even ask. Just
+say "give me my daily review" and it'll already be in there. If you skipped
+it during setup, ask Claude to set it up any time — it needs your Outlook
+and Teams connected, which Claude will check for you.
+
 ## Where your notes actually live
 
 Everything is saved as plain text files. If you're not sure exactly where,
@@ -38,9 +47,10 @@ one — but you never have to; talking to Claude is enough on its own.
 
 ## A few honest limits, for now
 
-- Nothing runs on its own yet — no automatic daily reminders, no
-  background bots. You ask, Claude answers. (If you want that later, it's
-  possible to add — just ask.)
+- Beyond the optional morning sweep, nothing else runs on its own — no
+  reminders, no other background checks. Everything else is you asking,
+  Claude answering. (If you want more automated later, it's possible to
+  add — just ask.)
 - This project never uploads your notes anywhere or pushes them to
   GitHub. Where exactly they're stored depends on how your Claude session
   is set up — if that matters to you, just ask Claude directly and it'll

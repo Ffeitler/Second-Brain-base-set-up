@@ -42,15 +42,25 @@ directly in PowerShell or cmd.exe.
 ## What you get, and what you don't
 
 You get: the vault/tooling split, the `$VAULT` contract, a health-check
-script, an idempotent-by-construction layout, and four Claude Code skills
-(`second-brain-session`, `raw-capture`, `daily-review`, `weekly-review`)
-that operate on your vault from day one.
+script, an idempotent-by-construction layout, and five Claude Code skills
+(`second-brain-session`, `raw-capture`, `daily-review`, `weekly-review`,
+`daily-sweep`) that operate on your vault from day one.
 
-You don't get: any scheduled jobs, bots, or channel integrations — those
-are specific to how *you* want to interact with your own second brain.
-`bin/example-flow.sh` is a template for adding your own once you know what
-you want (see `docs/LEARNINGS.md` #3 for the naming convention worth
-following once you have more than one).
+`daily-sweep` is the one flow that runs on a schedule by default, and it's
+opt-in: the `second-brain-starter` skill offers it during onboarding, and
+if accepted, sets it up as a Routine (a platform-level scheduled trigger,
+not cron/launchd) that fires once a day and asks a session to run the
+skill. It checks Outlook email/calendar and Teams chat via the Microsoft
+365 connector, and optionally a meeting-transcript connector (Fathom,
+Fireflies, tldv, Otter, or similar) if one is connected — see
+`skills/daily-sweep/SKILL.md` for exactly what it checks and how it
+degrades when a source isn't connected. Nothing else is scheduled or
+integrated with any other channel/bot — that's specific to how *you* want
+to interact with your own second brain. `bin/example-flow.sh` is still
+there as a template for OS-scheduled automation (cron/launchd/systemd) if
+you want that instead of/in addition to a Routine (see
+`docs/LEARNINGS.md` #3 for the naming convention worth following once you
+have more than one).
 
 ## Layout of this kit
 

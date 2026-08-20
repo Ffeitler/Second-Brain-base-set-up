@@ -153,7 +153,7 @@ Override by exporting \`VAULT\` before running.
 | \`bin/\` | Your scripts — one file per job, named \`bin/<job>.sh\` |
 | \`lib/common.sh\` | Shared helpers: vault resolution, logging, single-instance lock |
 | \`config/second-brain.env\` | Shared defaults (tracked); \`config/second-brain.local.env\` for per-machine secrets/overrides (gitignored) |
-| \`.claude/skills/\` | Claude Code skills that operate on the vault (session loader, raw capture, daily/weekly review) |
+| \`.claude/skills/\` | Claude Code skills that operate on the vault (session loader, raw capture, daily/weekly review, an optional daily email/calendar/chat sweep) |
 
 ## Getting started
 
@@ -168,7 +168,7 @@ EOF
 fi
 
 # Copy the generic skills in.
-for skill in second-brain-session raw-capture daily-review weekly-review; do
+for skill in second-brain-session raw-capture daily-review weekly-review daily-sweep; do
     if [ ! -d "$SB_REPO_DIR/.claude/skills/$skill" ]; then
         mkdir -p "$SB_REPO_DIR/.claude/skills/$skill"
         sed -e "s#__VAULT__#$SB_VAULT_DIR#g" -e "s#__NAME__#$SB_YOUR_NAME#g" \
