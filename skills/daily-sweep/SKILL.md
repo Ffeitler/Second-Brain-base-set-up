@@ -120,8 +120,8 @@ running start, not become its biggest file.
 
 ## Starting contact notes from a backfill (only during onboarding)
 
-Offered separately by `second-brain-starter`'s Step 8, only after a
-backfill has actually run. Turns the same backfilled data into a handful
+Offered separately by `second-brain-starter`'s contact-notes step, only
+after a backfill has actually run. Turns the same backfilled data into a handful
 of lightweight contact notes — the seed of a personal CRM, not an
 exhaustive directory.
 

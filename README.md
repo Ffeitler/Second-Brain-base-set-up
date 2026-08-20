@@ -28,9 +28,11 @@ and don't make me use a terminal.
    a sensible default for you.
 
 That's it. Claude does the rest and will explain, in plain language, what
-it made and how to use it going forward. If it asks for permission to run
-a command along the way, that's normal — it's just creating folders and
-files, nothing is sent anywhere else.
+it's about to do before doing it, and what it made afterward. It should
+read the setup script itself and tell you honestly what it does, rather
+than just asserting it's safe — if you want more detail than it offers,
+or want to see the actual script or command before approving anything,
+just ask.
 
 ## What you get
 

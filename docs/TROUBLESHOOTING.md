@@ -1,8 +1,12 @@
 # Troubleshooting
 
 **Claude asked for permission to run a command — is that okay?**
-Yes. Setting this up means creating folders and files, which Claude always
-asks permission for before doing. It's not sending anything anywhere else.
+Read what it says before approving, the same as you would for anything
+else. Claude should tell you plainly what a given step does and why
+before asking — if it doesn't, or you're not sure, ask it to explain
+first. This setup only needs to create folders and files on your own
+computer, but don't take that on faith from this document; have Claude
+confirm it for the specific thing it's about to run.
 
 **Claude says something like "git not found" or "command not found."**
 This setup needs [Git](https://git-scm.com/downloads) available to fetch
@@ -31,6 +35,6 @@ to this project itself that needs cancelling.
 
 **Something else went wrong and Claude is stuck.**
 Tell Claude plainly what happened ("that didn't work, can you try a
-different way?") — it can usually diagnose its own errors. If it keeps
-failing, ask it to explain the error in plain English rather than showing
-you the raw message, and go from there.
+different way?") — it can usually diagnose its own errors. Ask it to
+explain the error in plain English; if that's not enough to go on, ask it
+to show you the actual error message too.
