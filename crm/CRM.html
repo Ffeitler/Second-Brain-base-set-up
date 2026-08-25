@@ -82,6 +82,17 @@
     .toggle:hover { text-decoration: underline; }
     hr.ds-sep { border: none; border-top: 1px solid #f3f4f6; margin: 14px 0; }
 
+    /* Three-slot section blocks */
+    .slot-block { margin-bottom: 10px; padding: 10px 12px; border-radius: 6px; border-left: 3px solid; }
+    .slot-context { background: #f1f5f9; border-left-color: #94a3b8; }
+    .slot-past    { background: #fafafa; border-left-color: #d1d5db; }
+    .slot-next    { background: #f0fdf4; border-left-color: #22c55e; }
+    .slot-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.65px; margin-bottom: 5px; display: flex; align-items: baseline; gap: 6px; }
+    .slot-context .slot-label { color: #475569; }
+    .slot-past    .slot-label { color: #6b7280; }
+    .slot-next    .slot-label { color: #15803d; }
+    .slot-meta { font-size: 11px; font-weight: 400; color: #9ca3af; text-transform: none; letter-spacing: 0; }
+
     /* Empty */
     .empty-state { padding: 60px 20px; text-align: center; color: #9ca3af; font-size: 13px; }
   </style>
@@ -290,28 +301,28 @@ function openDetail(id) {
     ${r.daysSince!==null?`<span style="color:#9ca3af;font-size:12px;margin-left:8px;">${r.daysSince}d since last signal</span>`:''}</div>
   </div>`;
 
-  // Context (notes_digest)
+  html += `<hr class="ds-sep">`;
+
+  // Context (notes_digest) — where things stand
   if (r.notesDigest) {
-    html += `<div class="ds">
-      <div class="dl">Context</div>
+    html += `<div class="slot-block slot-context">
+      <div class="slot-label">Where things stand</div>
       <div class="dv-dim">${esc(r.notesDigest)}</div>
     </div>`;
   }
 
-  html += `<hr class="ds-sep">`;
-
-  // Last action
+  // Last action — what happened
   if (r.lastAction) {
-    html += `<div class="ds">
-      <div class="dl">Last action${r.lastSignal?' &nbsp;·&nbsp; '+r.lastSignal:''}</div>
+    html += `<div class="slot-block slot-past">
+      <div class="slot-label">What happened${r.lastSignal?`<span class="slot-meta">${r.lastSignal}</span>`:''}</div>
       <div class="dv">${esc(r.lastAction)}</div>
     </div>`;
   }
 
-  // Next action
+  // Next action — what to do next
   if (r.nextAction) {
-    html += `<div class="ds">
-      <div class="dl">Next action${r.nextActionDue?' &nbsp;·&nbsp; due '+r.nextActionDue:''}</div>
+    html += `<div class="slot-block slot-next">
+      <div class="slot-label">What to do next${r.nextActionDue?`<span class="slot-meta">due ${r.nextActionDue}</span>`:''}</div>
       <div class="dv-action">${esc(r.nextAction)}</div>
     </div>`;
   }
